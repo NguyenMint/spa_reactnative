@@ -1,0 +1,1 @@
+export const IPConfig="192.168.1.114";
